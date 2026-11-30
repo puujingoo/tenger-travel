@@ -11,9 +11,10 @@
 
 ## Интернетэд байршуулах (deploy)
 
-- Эхлүүлэх команд: `Procfile` дотор бий (`web: python server.py`).
-- Сервер `PORT` хувьсагчийг автоматаар уншина.
-- `.env` файл GitHub руу ордоггүй. Тиймээс платформын **Environment variables** хэсэгт дараах 4 утгыг нэмнэ:
+- Build Command: `pip install -r requirements.txt`
+- Start Command: `python server.py` (`Procfile` дотор `web: python server.py` гэж тохируулсан).
+- Сервер платформоос өгсөн `PORT` дээр `0.0.0.0` хаягаар сонсож, гаднаас хандах хүсэлтийг авна.
+- `.env` файл GitHub руу ордоггүй. Байршуулсан орчинд `.env` файл шаардлагагүй; платформын **Environment variables** хэсэгт дараах утгуудыг нэмнэ:
   - `SUPABASE_URL`
   - `SUPABASE_ANON_KEY`: `sb_publishable_...` түлхүүр
   - `SUPABASE_SECRET_KEY`: `sb_secret_...` түлхүүр
